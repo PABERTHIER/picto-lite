@@ -34,7 +34,7 @@ jobs:
 
       # Step 5: Setup Yarn
       - name: 🛠️ Setup Yarn
-        run: corepack prepare yarn@4.13.0 --activate
+        run: corepack prepare yarn@4.18.1 --activate
 
       # Step 6: Install dependencies
       - name: 🛠️ Install dependencies
