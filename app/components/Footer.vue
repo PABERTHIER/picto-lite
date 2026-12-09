@@ -40,6 +40,7 @@ const authorName = computed(() => t('about.author'))
   min-height: $footer-height;
   padding: 12px max(20px, env(safe-area-inset-right, 0px)) 12px
     max(20px, env(safe-area-inset-left, 0px));
+  padding-bottom: max(12px, env(safe-area-inset-bottom, 0px));
   background-color: var(--color-shell);
 
   .left-part {

@@ -108,7 +108,6 @@ body {
 
     .page-content {
       padding: 20px;
-      padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
     }
   }
 
@@ -124,19 +123,6 @@ body {
     background-color: var(--color-shell);
     border-top: 1px solid var(--color-border);
     box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.08);
-  }
-}
-
-// Handle safe areas on modern devices
-@supports (padding: max(0px)) {
-  #layoutContainer {
-    #footer-container {
-      padding-bottom: max(env(safe-area-inset-bottom), 0px);
-    }
-
-    #page-container .page-content {
-      padding-bottom: calc(20px + max(env(safe-area-inset-bottom), 0px));
-    }
   }
 }
 
